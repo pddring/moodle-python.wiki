@@ -1,4 +1,5 @@
 Welcome to the wiki page for the withcode moodle activity module.
+![Writing code](https://user-images.githubusercontent.com/760604/34080002-95be5aaa-e32f-11e7-9c05-3843673c5ce8.png)
 
 This module is designed for teachers to be able to create interactive python programming activities that students can learn from and get instant feedback on their attempts.
 
@@ -29,9 +30,8 @@ I've designed this plugin around these three stages so that each programming act
 Whilst the plugin is still under development, I'll try to document how to use it as best as I can here:
 
 ## Teacher guide:
-- How to create a new python activity
-- How to track students' progress
+- [How to create a new python activity]
+- [How to track students' progress]
 
 ## Student guide
-- How to write and run code
-- How to find out your grade
+- [How to write and run code]
