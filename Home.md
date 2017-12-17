@@ -30,8 +30,8 @@ I've designed this plugin around these three stages so that each programming act
 Whilst the plugin is still under development, I'll try to document how to use it as best as I can here:
 
 ## Teacher guide:
-- [How to create a new python activity]
-- [How to track students' progress]
+- [[How to create a new python activity]]
+- [[How to track students' progress]]
 
 ## Student guide
-- [How to write and run code]
+- [[How to write and run code]]
