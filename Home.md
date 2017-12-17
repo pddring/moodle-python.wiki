@@ -16,3 +16,22 @@ This plugin is designed and maintained by P. Dring who's currently Head of Compu
 After a couple of years of development, the next stage was to integrate assignments and self-marking tests so that teachers could track the progress of students and students could get instant feedback on the correctness of their code.
 
 The distinctive feature of create.withcode.uk is that you don't need any login details to use it but that would make it of limited use for tracking the efforts of specific individual students. That's why I've been working on this moodle plugin.
+
+# Mentality
+I've found that when learning to code, there are three types of activity that are the most helpful for teachers and students:
+- Try it: You're given working code that demonstrates a concept.
+- Debug it: You're given broken code that deliberately contains bugs which need to be found and fixed.
+- Extend it: You're given a starting point and and an idea for an open ended project to show off your skills and understanding
+
+I've designed this plugin around these three stages so that each programming activity has all three aspects. This should encourage differentiation and make sure that the pedagogy of learning to program isn't forgotten amidst all of the syntax.
+
+# User guide
+Whilst the plugin is still under development, I'll try to document how to use it as best as I can here:
+
+## Teacher guide:
+- How to create a new python activity
+- How to track students' progress
+
+## Student guide
+- How to write and run code
+- How to find out your grade
